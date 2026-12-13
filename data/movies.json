@@ -8,6 +8,48 @@
    "description": "Novità da CB01.\nPagina originale: https://cb01one.site/non-usate-i-dns-di-google-ecco-perche-dovreste-cambiarli-subito/"
   },
   {
+   "id": "tt14407336",
+   "type": "movie",
+   "name": "The Beast",
+   "poster": "https://image.tmdb.org/t/p/w500/wqetSum9DlBl6lZLl86kXMNyuC5.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/the-beast-caccia-al-presidente-hd-2026/"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "In nome di altri",
+   "poster": "https://image.tmdb.org/t/p/w500/q2brRu8MGb9YuRzMhJ7Dj0vMHbB.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/in-nome-di-altri-hd-2026/"
+  },
+  {
+   "id": "tt0878649",
+   "type": "movie",
+   "name": "Bad Day",
+   "poster": "https://image.tmdb.org/t/p/w500/l6qkkr4VuHFLobU1wdf0RuCu565.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/bad-day-hd-2026/"
+  },
+  {
+   "id": "tt43675842",
+   "type": "movie",
+   "name": "The Metod",
+   "poster": "https://image.tmdb.org/t/p/w500/jsZaXyvx2K5Z0nsU1mlJQdGTUlj.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/the-metod-hd-2026/"
+  },
+  {
+   "id": "tt32432428",
+   "type": "movie",
+   "name": "Un'altra notte violenta e silenziosa",
+   "poster": "https://image.tmdb.org/t/p/w500/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/unaltra-notte-violenta-e-silenziosa-2026/"
+  },
+  {
+   "id": "tt13609648",
+   "type": "movie",
+   "name": "Ragione e sentimento",
+   "poster": "https://image.tmdb.org/t/p/w500/bwZCHb0qCFP2QT3QylGixpsNo8D.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/ragione-e-sentimento-hd-2026/"
+  },
+  {
    "id": "tt34735922",
    "type": "movie",
    "name": "Bloody Tennis",
@@ -48,41 +90,6 @@
    "name": "The Plague",
    "poster": "https://image.tmdb.org/t/p/w500/b0RWuqzgvyfiIYU4QfgJHhmxZF4.jpg",
    "description": "Novità da CB01.\nPagina originale: https://cb01one.site/the-plague-hd-2025/"
-  },
-  {
-   "id": "tt14371256",
-   "type": "movie",
-   "name": "Klara e il sole",
-   "poster": "https://image.tmdb.org/t/p/w500/9pbXmKk4EgTkQKBdiCgiEdhI6eG.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/klara-e-il-sole-hd-2026/"
-  },
-  {
-   "id": "tt39219651",
-   "type": "movie",
-   "name": "The 12 Dates of Christmas",
-   "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/the-12-dates-of-christmas-hd-2026/"
-  },
-  {
-   "id": "tt34966140",
-   "type": "movie",
-   "name": "Ti presento i Fotter",
-   "poster": "https://image.tmdb.org/t/p/w500/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/ti-presento-i-fotter-2026/"
-  },
-  {
-   "id": "tt36109528",
-   "type": "movie",
-   "name": "Salvando Bella",
-   "poster": "https://image.tmdb.org/t/p/w500/3o6YkIcJvncIuEAj1DN1V6IZMBP.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/salvando-bella-2026/"
-  },
-  {
-   "id": "tt35670732",
-   "type": "movie",
-   "name": "Penny Lane Is Dead",
-   "poster": "https://image.tmdb.org/t/p/w500/bg5g4CeHKYLcC0lrNRhbv7mjnD8.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.site/penny-lane-is-dead-2025/"
   }
  ]
 }

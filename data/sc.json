@@ -5,6 +5,16 @@
    "name": "SC – I titoli del momento",
    "metas": [
     {
+     "id": "tt2352789",
+     "type": "series",
+     "name": "MasterChef Italia",
+     "poster": "https://image.tmdb.org/t/p/w500/iZFz1uETlpSzwLlbR5zA0FNc2Xl.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/1955-masterchef-italia",
+     "genres": [
+      "Serie TV"
+     ]
+    },
+    {
      "id": "tt27792190",
      "type": "series",
      "name": "Maxton Hall - Il mondo tra di noi",
@@ -133,6 +143,16 @@
      ]
     },
     {
+     "id": "tt32375763",
+     "type": "series",
+     "name": "12 12 12",
+     "poster": "https://image.tmdb.org/t/p/w500/cuk89BAhoyDKCByq7tyJHv5Wa8W.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66573-12-12-12",
+     "genres": [
+      "Serie TV"
+     ]
+    },
+    {
      "id": "tt39325975",
      "type": "series",
      "name": "L'imperatrice",
@@ -141,6 +161,13 @@
      "genres": [
       "Serie TV"
      ]
+    },
+    {
+     "id": "tt38773219",
+     "type": "movie",
+     "name": "Scrooge e gli spiriti del Natale",
+     "poster": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66612-scrooge-e-gli-spiriti-del-natale"
     },
     {
      "id": "tt40706426",
@@ -241,33 +268,6 @@
      "genres": [
       "Serie TV"
      ]
-    },
-    {
-     "id": "tt4406178",
-     "type": "series",
-     "name": "The Gilded Age",
-     "poster": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/7244-the-gilded-age",
-     "genres": [
-      "Serie TV"
-     ]
-    },
-    {
-     "id": "tt36838423",
-     "type": "series",
-     "name": "Miraculous - Le storie di Ladybug e Chat Noir",
-     "poster": "https://image.tmdb.org/t/p/w500/5jIhqzkLRxVoENcbX9RJcD3r4hI.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/6838-miraculous-le-storie-di-ladybug-e-chat-noir",
-     "genres": [
-      "Serie TV"
-     ]
-    },
-    {
-     "id": "tt43663295",
-     "type": "movie",
-     "name": "A Story of Derry",
-     "poster": "https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66468-a-story-of-derry"
     }
    ]
   },
@@ -339,6 +339,13 @@
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66461-apocalipsis-z-il-nuovo-mondo"
     },
     {
+     "id": "tt14407336",
+     "type": "movie",
+     "name": "THE BEAST - CACCIA AL PRESIDENTE",
+     "poster": "https://image.tmdb.org/t/p/w500/wqetSum9DlBl6lZLl86kXMNyuC5.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66768-the-beast-caccia-al-presidente"
+    },
+    {
      "id": "tt28498219",
      "type": "movie",
      "name": "Matchbox: Il film",
@@ -367,13 +374,6 @@
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66197-the-rush-corsa-contro-il-tempo"
     },
     {
-     "id": "tt34564059",
-     "type": "movie",
-     "name": "The Runner",
-     "poster": "https://image.tmdb.org/t/p/w500/e1LYkXpVLTNOf6HKcizbLPmMQb8.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65625-the-runner"
-    },
-    {
      "id": "tt43679852",
      "type": "movie",
      "name": "LEGO Star Wars: The Mandalorian",
@@ -386,6 +386,13 @@
      "name": "Mayday",
      "poster": "https://image.tmdb.org/t/p/w500/hEPE2DP26os4LRcajwfR7l3UOv6.jpg",
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65640-mayday"
+    },
+    {
+     "id": "tt34564059",
+     "type": "movie",
+     "name": "The Runner",
+     "poster": "https://image.tmdb.org/t/p/w500/e1LYkXpVLTNOf6HKcizbLPmMQb8.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65625-the-runner"
     },
     {
      "id": "tt3528810",
@@ -477,13 +484,6 @@
      "name": "Jackass: Best and Last",
      "poster": "https://image.tmdb.org/t/p/w500/tfgccePxnswMqhmtxafliLlcCVR.jpg",
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/64445-jackass-best-and-last"
-    },
-    {
-     "id": "tt8814476",
-     "type": "movie",
-     "name": "Supergirl",
-     "poster": "https://image.tmdb.org/t/p/w500/s8JXiMG0skg5onZi49d7n2nuXjs.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/60266-supergirl"
     }
    ]
   },
@@ -491,6 +491,13 @@
    "id": "thriller",
    "name": "SC – Thriller",
    "metas": [
+    {
+     "id": "tt38973703",
+     "type": "movie",
+     "name": "In nome di altri",
+     "poster": "https://image.tmdb.org/t/p/w500/q2brRu8MGb9YuRzMhJ7Dj0vMHbB.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66767-in-nome-di-altri"
+    },
     {
      "id": "tt18351090",
      "type": "movie",
@@ -574,6 +581,13 @@
      "name": "Animals",
      "poster": "https://image.tmdb.org/t/p/w500/zaMDxdza6goInr1dnKdRRhIn6Aq.jpg",
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66299-animals"
+    },
+    {
+     "id": "tt14407336",
+     "type": "movie",
+     "name": "THE BEAST - CACCIA AL PRESIDENTE",
+     "poster": "https://image.tmdb.org/t/p/w500/wqetSum9DlBl6lZLl86kXMNyuC5.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66768-the-beast-caccia-al-presidente"
     },
     {
      "id": "tt1285016",
@@ -686,20 +700,6 @@
      "name": "La captura",
      "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65516-la-captura"
-    },
-    {
-     "id": "tt32338669",
-     "type": "movie",
-     "name": "Mutiny - Inverti la rotta",
-     "poster": "https://image.tmdb.org/t/p/w500/o4MXnSWwOnA4kftJ3NwZTIw2PuY.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65543-mutiny-inverti-la-rotta"
-    },
-    {
-     "id": "tt1591095",
-     "type": "movie",
-     "name": "Insidious - Fuori dall’Altrove",
-     "poster": "https://image.tmdb.org/t/p/w500/p5HxqSZr6WyXt7ARtK3PPuJehKC.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66284-insidious-fuori-dallaltrove"
     }
    ]
   },
@@ -1320,6 +1320,13 @@
    "name": "SC – Crime",
    "metas": [
     {
+     "id": "tt38973703",
+     "type": "movie",
+     "name": "In nome di altri",
+     "poster": "https://image.tmdb.org/t/p/w500/q2brRu8MGb9YuRzMhJ7Dj0vMHbB.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66767-in-nome-di-altri"
+    },
+    {
      "id": "tt31614143",
      "type": "series",
      "name": "L'omicidio di JonBenét Ramsey",
@@ -1370,21 +1377,21 @@
      ]
     },
     {
-     "id": "tt44079238",
-     "type": "series",
-     "name": "La legge della bestia",
-     "poster": "https://image.tmdb.org/t/p/w500/u7hQSvHz05x3Z6avbLDDhGuKgE8.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66622-la-legge-della-bestia",
-     "genres": [
-      "Serie TV"
-     ]
-    },
-    {
      "id": "tt0959086",
      "type": "series",
      "name": "Gordon",
      "poster": "https://image.tmdb.org/t/p/w500/9kKqbxsXSzW1H6Se46mOcZm7Rhy.jpg",
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66623-gordon",
+     "genres": [
+      "Serie TV"
+     ]
+    },
+    {
+     "id": "tt44079238",
+     "type": "series",
+     "name": "La legge della bestia",
+     "poster": "https://image.tmdb.org/t/p/w500/u7hQSvHz05x3Z6avbLDDhGuKgE8.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66622-la-legge-della-bestia",
      "genres": [
       "Serie TV"
      ]
@@ -1400,13 +1407,6 @@
      ]
     },
     {
-     "id": "tt1307989",
-     "type": "movie",
-     "name": "Never Surrender",
-     "poster": "https://image.tmdb.org/t/p/w500/3EMaDo7LSbn4kle5hFw4DRIFAK6.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66566-never-surrender"
-    },
-    {
      "id": "tt32375763",
      "type": "series",
      "name": "12 12 12",
@@ -1415,6 +1415,13 @@
      "genres": [
       "Serie TV"
      ]
+    },
+    {
+     "id": "tt1307989",
+     "type": "movie",
+     "name": "Never Surrender",
+     "poster": "https://image.tmdb.org/t/p/w500/3EMaDo7LSbn4kle5hFw4DRIFAK6.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66566-never-surrender"
     },
     {
      "id": "tt12632070",
@@ -1481,6 +1488,13 @@
      ]
     },
     {
+     "id": "tt2338107",
+     "type": "movie",
+     "name": "Masterplan",
+     "poster": "https://image.tmdb.org/t/p/w500/hnGgivyxQSgAuZaD53kgM4zR9Ky.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66345-masterplan"
+    },
+    {
      "id": "tt38732131",
      "type": "series",
      "name": "Organize Isler: Money Trap",
@@ -1489,13 +1503,6 @@
      "genres": [
       "Serie TV"
      ]
-    },
-    {
-     "id": "tt2338107",
-     "type": "movie",
-     "name": "Masterplan",
-     "poster": "https://image.tmdb.org/t/p/w500/hnGgivyxQSgAuZaD53kgM4zR9Ky.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66345-masterplan"
     },
     {
      "id": "tt0397612",
@@ -1535,13 +1542,6 @@
      ]
     },
     {
-     "id": "tt35856037",
-     "type": "movie",
-     "name": "Your Mother Your Mother Your Mother",
-     "poster": "https://image.tmdb.org/t/p/w500/4KaPZSKnInnArErTTgy9Oy14leR.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66500-your-mother-your-mother-your-mother"
-    },
-    {
      "id": "tt6933238",
      "type": "movie",
      "name": "UNABOMBER",
@@ -1569,6 +1569,13 @@
      ]
     },
     {
+     "id": "tt35856037",
+     "type": "movie",
+     "name": "Your Mother Your Mother Your Mother",
+     "poster": "https://image.tmdb.org/t/p/w500/4KaPZSKnInnArErTTgy9Oy14leR.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66500-your-mother-your-mother-your-mother"
+    },
+    {
      "id": "tt34206385",
      "type": "movie",
      "name": "Primetime",
@@ -1584,16 +1591,6 @@
      "genres": [
       "Serie TV"
      ]
-    },
-    {
-     "id": "tt39495239",
-     "type": "series",
-     "name": "黑白清道夫",
-     "poster": "https://image.tmdb.org/t/p/w500/mZ0rPTMe9XfrWRUAeoJzr62cyIa.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65867-the-fixers",
-     "genres": [
-      "Serie TV"
-     ]
     }
    ]
   },
@@ -1601,6 +1598,23 @@
    "id": "commedia",
    "name": "SC – Commedia",
    "metas": [
+    {
+     "id": "tt36189520",
+     "type": "series",
+     "name": "Garfield",
+     "poster": "https://image.tmdb.org/t/p/w500/dMYIs8USzDHsFCo9m6VwvQ556PM.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66770-garfield",
+     "genres": [
+      "Serie TV"
+     ]
+    },
+    {
+     "id": "tt0878649",
+     "type": "movie",
+     "name": "Bad Day",
+     "poster": "https://image.tmdb.org/t/p/w500/l6qkkr4VuHFLobU1wdf0RuCu565.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66766-bad-day"
+    },
     {
      "id": "tt13445688",
      "type": "movie",
@@ -1826,26 +1840,6 @@
      "name": "Ali G: Who Iz I?",
      "poster": "https://image.tmdb.org/t/p/w500/ivbOIymnvpzE8Em3dnqAMKm9a1p.jpg",
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66446-ali-g-who-iz-i"
-    },
-    {
-     "id": "tt35926686",
-     "type": "series",
-     "name": "It Gets Worse",
-     "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66394-it-gets-worse",
-     "genres": [
-      "Serie TV"
-     ]
-    },
-    {
-     "id": "tt21952924",
-     "type": "series",
-     "name": "Phony",
-     "poster": "https://image.tmdb.org/t/p/w500/aS9T8lhaefDpAubyOuwSBn8KYuw.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66380-phony",
-     "genres": [
-      "Serie TV"
-     ]
     }
    ]
   },
@@ -1875,18 +1869,18 @@
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66564-allen"
     },
     {
-     "id": "tt34890576",
-     "type": "movie",
-     "name": "Clayface",
-     "poster": "https://image.tmdb.org/t/p/w500/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65705-clayface"
-    },
-    {
      "id": "tt14371256",
      "type": "movie",
      "name": "Klara e il sole",
      "poster": "https://image.tmdb.org/t/p/w500/9pbXmKk4EgTkQKBdiCgiEdhI6eG.jpg",
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66538-klara-e-il-sole"
+    },
+    {
+     "id": "tt34890576",
+     "type": "movie",
+     "name": "Clayface",
+     "poster": "https://image.tmdb.org/t/p/w500/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65705-clayface"
     },
     {
      "id": "tt3608918",
@@ -2090,21 +2084,21 @@
      ]
     },
     {
-     "id": "tt39957390",
-     "type": "series",
-     "name": "Bass X Machina",
-     "poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66489-bass-x-machina",
-     "genres": [
-      "Serie TV"
-     ]
-    },
-    {
      "id": "tt39325975",
      "type": "series",
      "name": "L’imperatrice risposata",
      "poster": "https://image.tmdb.org/t/p/w500/fmHnoe3eKjfikufa1jxLPmiKZCb.jpg",
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66491-limperatrice-risposata",
+     "genres": [
+      "Serie TV"
+     ]
+    },
+    {
+     "id": "tt39957390",
+     "type": "series",
+     "name": "Bass X Machina",
+     "poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/66489-bass-x-machina",
      "genres": [
       "Serie TV"
      ]
@@ -2509,18 +2503,18 @@
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/60277-pitfall"
     },
     {
-     "id": "tt41604789",
-     "type": "movie",
-     "name": "Chum: Esca mortale",
-     "poster": "https://image.tmdb.org/t/p/w500/uJOW6pWxJ0i5sji9VXRR6Y1wXyE.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65638-chum-esca-mortale"
-    },
-    {
      "id": "tt26657236",
      "type": "movie",
      "name": "Backrooms",
      "poster": "https://image.tmdb.org/t/p/w500/MIINS3Q31PEYGM7d3mwJE5mV4L.jpg",
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/59111-backrooms"
+    },
+    {
+     "id": "tt41604789",
+     "type": "movie",
+     "name": "Chum: Esca mortale",
+     "poster": "https://image.tmdb.org/t/p/w500/uJOW6pWxJ0i5sji9VXRR6Y1wXyE.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65638-chum-esca-mortale"
     },
     {
      "id": "tt34385135",
@@ -2732,18 +2726,18 @@
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/65658-the-odyssey"
     },
     {
-     "id": "tt32278481",
-     "type": "movie",
-     "name": "Enola Holmes 3",
-     "poster": "https://image.tmdb.org/t/p/w500/zRAFS10kZ0o8IyOLe2HVMsUgEXO.jpg",
-     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/60262-enola-holmes-3"
-    },
-    {
      "id": "tt32890033",
      "type": "movie",
      "name": "Minions & Monsters",
      "poster": "https://image.tmdb.org/t/p/w500/hDfC9WQin91nqgAOpmyiuKf6uZS.jpg",
      "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/64353-minions-monsters"
+    },
+    {
+     "id": "tt32278481",
+     "type": "movie",
+     "name": "Enola Holmes 3",
+     "poster": "https://image.tmdb.org/t/p/w500/zRAFS10kZ0o8IyOLe2HVMsUgEXO.jpg",
+     "description": "Da StreamingCommunity.\nPagina originale: https://streamingcommunityz.place/it/titles/60262-enola-holmes-3"
     },
     {
      "id": "tt8814476",

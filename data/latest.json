@@ -1,6 +1,20 @@
 {
  "metas": [
   {
+   "id": "tt8493504",
+   "type": "movie",
+   "name": "Storie di seduzione",
+   "poster": "https://image.tmdb.org/t/p/w500/8qC4dKtG0liSSHMQwHmDgpFGeyY.jpg",
+   "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.site/storie-di-seduzione-hd-1995/"
+  },
+  {
+   "id": "tt32321803",
+   "type": "movie",
+   "name": "La vendetta perfetta",
+   "poster": "https://image.tmdb.org/t/p/w500/nDHdFt5EtpZRk8bRkJowruVXqGP.jpg",
+   "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.site/la-vendetta-perfetta-bear-country-hd-2026/"
+  },
+  {
    "id": "tt14867006",
    "type": "movie",
    "name": "V/H/S/94",
@@ -55,20 +69,6 @@
    "name": "Clayface",
    "poster": "https://image.tmdb.org/t/p/w500/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
    "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.site/clayface-hd-2026/"
-  },
-  {
-   "id": "cb01m68747470733a2f2f636230316f6e652e736974652f617272656e64657273692d6f2d6d6f726972652d313939312f",
-   "type": "movie",
-   "name": "Arrendersi o morire",
-   "poster": "https://cb01one.site/wp-content/uploads/2014/05/72VBsOrSqAL._SL1500_-17.jpg",
-   "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.site/arrendersi-o-morire-1991/"
-  },
-  {
-   "id": "tt33829446",
-   "type": "movie",
-   "name": "Un libro sotto l'albero",
-   "poster": "https://image.tmdb.org/t/p/w500/nP3Azz2qIKoWqJElHbYq8J3s0Pa.jpg",
-   "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.site/un-libro-sotto-lalbero-hd-2024/"
   }
  ]
 }

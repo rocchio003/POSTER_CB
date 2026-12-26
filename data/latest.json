@@ -8,6 +8,27 @@
    "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.world/il-gatto-col-cappello-hd-2026/"
   },
   {
+   "id": "tt22022784",
+   "type": "movie",
+   "name": "La mia amica Zoe",
+   "poster": "https://image.tmdb.org/t/p/w500/bDnmDsqSyCdnhlIj1MyZqltjylY.jpg",
+   "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.world/la-mia-amica-zoe-hd-2024/"
+  },
+  {
+   "id": "tt12070418",
+   "type": "movie",
+   "name": "I segni dell'amore",
+   "poster": "https://image.tmdb.org/t/p/w500/o4pS2bQL9N80mbRSnCknIRzTslJ.jpg",
+   "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.world/i-segni-dellamore-2022/"
+  },
+  {
+   "id": "tt0363291",
+   "type": "movie",
+   "name": "Rosafuria",
+   "poster": "https://image.tmdb.org/t/p/w500/8Wf6jW5Y8QVQFEsCKFX2QMmQokd.jpg",
+   "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.world/rosafuria-2002/"
+  },
+  {
    "id": "tt2414626",
    "type": "movie",
    "name": "Una storia di Natale 2",
@@ -48,27 +69,6 @@
    "name": "Creature dagli abissi",
    "poster": "https://cb01one.world/wp-content/uploads/2026/12/72VBsOrSqAL._SL1500_-46.jpg",
    "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.world/creature-dagli-abissi-1994/"
-  },
-  {
-   "id": "tt0089737",
-   "type": "movie",
-   "name": "Orfeo",
-   "poster": "https://image.tmdb.org/t/p/w500/pPlVPW7bp00OhaMuqeFtYHl8uT.jpg",
-   "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.world/orfeo-hd-2025/"
-  },
-  {
-   "id": "tt18119510",
-   "type": "movie",
-   "name": "Il bacio di Tosca",
-   "poster": "https://image.tmdb.org/t/p/w500/jnvWLbmIuj3MPOTmGbGtxf7zbr9.jpg",
-   "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.world/il-bacio-di-tosca-hd-1984/"
-  },
-  {
-   "id": "tt30795948",
-   "type": "movie",
-   "name": "Due ladri in fuga",
-   "poster": "https://image.tmdb.org/t/p/w500/uIlJ1wOlEt5K3NowJQDG4qscQAC.jpg",
-   "description": "Ultimo aggiunto su CB01.\nPagina originale: https://cb01one.world/due-ladri-in-fuga-hd-2024/"
   }
  ]
 }

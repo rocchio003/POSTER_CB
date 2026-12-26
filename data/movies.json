@@ -1,6 +1,41 @@
 {
  "metas": [
   {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Parte tre",
+   "poster": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/dune-parte-tre-2026/"
+  },
+  {
+   "id": "tt0824756",
+   "type": "movie",
+   "name": "Ghost Soldier",
+   "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/ghost-soldier-hd-2026/"
+  },
+  {
+   "id": "tt17081112",
+   "type": "movie",
+   "name": "Boonie Bears",
+   "poster": "https://image.tmdb.org/t/p/w500/o3qnlWkWc6ANtq98szmZhyz22RP.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/boonie-bears-il-segreto-dei-due-mondi-hd-2026/"
+  },
+  {
+   "id": "tt1468344",
+   "type": "movie",
+   "name": "Le leonesse",
+   "poster": "https://image.tmdb.org/t/p/w500/irHrEhHYW4zkSiEBLFgnqh0rUR6.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/le-leonesse-hd-2025/"
+  },
+  {
+   "id": "tt34471850",
+   "type": "movie",
+   "name": "Protector",
+   "poster": "https://image.tmdb.org/t/p/w500/icOZpnGuH9YrEaW3wrw5GJaXGih.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/protector-hd-2025/"
+  },
+  {
    "id": "tt38958590",
    "type": "movie",
    "name": "Mission: Cross 2",
@@ -48,41 +83,6 @@
    "name": "ChaO",
    "poster": "https://image.tmdb.org/t/p/w500/9DUQNctXzcIWuOJDiYlVJdeCZyS.jpg",
    "description": "Novità da CB01.\nPagina originale: https://cb01one.world/chao-hd-2025/"
-  },
-  {
-   "id": "tt34374553",
-   "type": "movie",
-   "name": "Victorian Psycho",
-   "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/victorian-psycho-sub-ita-2026/"
-  },
-  {
-   "id": "tt29468874",
-   "type": "movie",
-   "name": "Beast of War",
-   "poster": "https://image.tmdb.org/t/p/w500/df6e62HYrLwRjC8Co3pEFFe2n4h.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/beast-of-war-hd-2025/"
-  },
-  {
-   "id": "tt30235784",
-   "type": "movie",
-   "name": "Winter of the Crow",
-   "poster": "https://image.tmdb.org/t/p/w500/U5vhHOZnpnmiW3rQiyDGBssVqK.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/winter-of-the-crow-sub-ita-2025/"
-  },
-  {
-   "id": "tt2321555",
-   "type": "movie",
-   "name": "Il Gatto col Cappello",
-   "poster": "https://image.tmdb.org/t/p/w500/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/il-gatto-col-cappello-hd-2026/"
-  },
-  {
-   "id": "tt18270542",
-   "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://image.tmdb.org/t/p/w500/lgnUZXIbGUfqC3CYglLNWpOM3nh.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/ray-gunn-hd-2026/"
   }
  ]
 }

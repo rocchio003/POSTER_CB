@@ -1,88 +1,88 @@
 {
  "metas": [
   {
+   "id": "tt38958590",
+   "type": "movie",
+   "name": "Mission: Cross 2",
+   "poster": "https://image.tmdb.org/t/p/w500/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/mission-cross-2-hd-2026/"
+  },
+  {
+   "id": "tt0457275",
+   "type": "movie",
+   "name": "Altered",
+   "poster": "https://image.tmdb.org/t/p/w500/niQq7jV4IgFcSsXYAyjYByUsZwK.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/altered-la-rivolta-hd-2025/"
+  },
+  {
+   "id": "tt21357150",
+   "type": "movie",
+   "name": "Avengers: Doomsday",
+   "poster": "https://image.tmdb.org/t/p/w500/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/avengers-doomsday-2026/"
+  },
+  {
+   "id": "tt32333324",
+   "type": "movie",
+   "name": "Batman: Knightfall",
+   "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/batman-knightfall-part-2-knightquest-sub-ita-2026/"
+  },
+  {
    "id": "tt0051220",
    "type": "movie",
    "name": "Zemsta",
    "poster": "https://image.tmdb.org/t/p/w500/5iT2VT81FKhaW4GQDYkOzrRKCzl.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/zemsta-vendetta-hd-2026/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/zemsta-vendetta-hd-2026/"
   },
   {
    "id": "tt36408401",
    "type": "movie",
    "name": "Le nuove disavventure di Cliff Booth",
    "poster": "https://image.tmdb.org/t/p/w500/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/le-nuove-disavventure-di-cliff-booth-hd-2026/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/le-nuove-disavventure-di-cliff-booth-hd-2026/"
   },
   {
    "id": "tt36592916",
    "type": "movie",
    "name": "ChaO",
    "poster": "https://image.tmdb.org/t/p/w500/9DUQNctXzcIWuOJDiYlVJdeCZyS.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/chao-hd-2025/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/chao-hd-2025/"
   },
   {
    "id": "tt34374553",
    "type": "movie",
    "name": "Victorian Psycho",
    "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/victorian-psycho-sub-ita-2026/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/victorian-psycho-sub-ita-2026/"
   },
   {
    "id": "tt29468874",
    "type": "movie",
    "name": "Beast of War",
    "poster": "https://image.tmdb.org/t/p/w500/df6e62HYrLwRjC8Co3pEFFe2n4h.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/beast-of-war-hd-2025/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/beast-of-war-hd-2025/"
   },
   {
    "id": "tt30235784",
    "type": "movie",
    "name": "Winter of the Crow",
    "poster": "https://image.tmdb.org/t/p/w500/U5vhHOZnpnmiW3rQiyDGBssVqK.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/winter-of-the-crow-sub-ita-2025/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/winter-of-the-crow-sub-ita-2025/"
   },
   {
    "id": "tt2321555",
    "type": "movie",
    "name": "Il Gatto col Cappello",
    "poster": "https://image.tmdb.org/t/p/w500/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/il-gatto-col-cappello-hd-2026/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/il-gatto-col-cappello-hd-2026/"
   },
   {
    "id": "tt18270542",
    "type": "movie",
    "name": "Ray Gunn",
    "poster": "https://image.tmdb.org/t/p/w500/lgnUZXIbGUfqC3CYglLNWpOM3nh.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/ray-gunn-hd-2026/"
-  },
-  {
-   "id": "tt32192760",
-   "type": "movie",
-   "name": "A New Dawn",
-   "poster": "https://image.tmdb.org/t/p/w500/a105UQIL5lblYEeYOtyrsCCjfjO.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/a-new-dawn-hd-2026/"
-  },
-  {
-   "id": "tt34487826",
-   "type": "movie",
-   "name": "Spezie e bugie",
-   "poster": "https://image.tmdb.org/t/p/w500/mOZyiorBFLBiHopLsyLpFmgiGzx.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/spezie-e-bugie-la-piccola-cucina-di-mehdi-2025/"
-  },
-  {
-   "id": "tt38813823",
-   "type": "movie",
-   "name": "Ultimo schiaffo",
-   "poster": "https://image.tmdb.org/t/p/w500/n2sbQqpS0e1C0YpIGdJ0C2CDQIB.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/ultimo-schiaffo-hd-2025/"
-  },
-  {
-   "id": "tt32090596",
-   "type": "movie",
-   "name": "Vítimas do Dia",
-   "poster": "https://image.tmdb.org/t/p/w500/qoohRRRIH67NN7vORNeVDARr2SK.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.life/vitimas-do-dia-hd-2025/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/ray-gunn-hd-2026/"
   }
  ]
 }

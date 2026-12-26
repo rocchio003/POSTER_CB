@@ -1,6 +1,26 @@
 {
  "metas": [
   {
+   "id": "tt7441658",
+   "type": "series",
+   "name": "Black Clover",
+   "poster": "https://image.tmdb.org/t/p/w500/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/serietv/black-clover/",
+   "genres": [
+    "Serie TV"
+   ]
+  },
+  {
+   "id": "tt37022512",
+   "type": "series",
+   "name": "The Other Bennet Sister",
+   "poster": "https://image.tmdb.org/t/p/w500/esU4D2XSA7hNHC8G2bmMkvX5g5H.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/serietv/the-other-bennet-sister-orgoglio-e-riscatto/",
+   "genres": [
+    "Serie TV"
+   ]
+  },
+  {
    "id": "cb01s68747470733a2f2f636230316f6e652e776f726c642f736572696574762f67726f74657371717175652f",
    "type": "series",
    "name": "Grotesqqque",
@@ -96,26 +116,6 @@
    "name": "Grey's Anatomy",
    "poster": "https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "description": "Novità da CB01.\nPagina originale: https://cb01one.world/serietv/greys-anatomy/",
-   "genres": [
-    "Serie TV"
-   ]
-  },
-  {
-   "id": "tt21906554",
-   "type": "series",
-   "name": "The Hunting Party",
-   "poster": "https://image.tmdb.org/t/p/w500/mjJMOLr966Q78YUPu0pVA0ydBIP.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/serietv/the-hunting-party/",
-   "genres": [
-    "Serie TV"
-   ]
-  },
-  {
-   "id": "tt8962124",
-   "type": "series",
-   "name": "Emily in Paris",
-   "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/serietv/emily-in-paris/",
    "genres": [
     "Serie TV"
    ]

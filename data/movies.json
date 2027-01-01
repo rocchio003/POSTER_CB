@@ -1,88 +1,88 @@
 {
  "metas": [
   {
+   "id": "tt39302054",
+   "type": "movie",
+   "name": "Il malloppo",
+   "poster": "https://image.tmdb.org/t/p/w500/tTpHYA1XCg4ZzN2pn6n58XDiuxV.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/il-malloppo-hd-2026/"
+  },
+  {
+   "id": "tt37284855",
+   "type": "movie",
+   "name": "Quello che non siamo mai stati",
+   "poster": "https://image.tmdb.org/t/p/w500/zqxIT48mWFsC4NSjGEHAcp1pjEo.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/quello-che-non-siamo-mai-stati-hd-2026/"
+  },
+  {
+   "id": "tt38999215",
+   "type": "movie",
+   "name": "Frontaliers Sabotage",
+   "poster": "https://image.tmdb.org/t/p/w500/6dtZHb1YvyW5XCrNHsWiU2QzbgP.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/frontaliers-sabotage-hd-2026/"
+  },
+  {
+   "id": "tt10284944",
+   "type": "movie",
+   "name": "The Fix",
+   "poster": "https://image.tmdb.org/t/p/w500/vY7bY2xZymoIOti4WM5K29OMzCS.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/the-fix-hd-2026/"
+  },
+  {
+   "id": "tt5020920",
+   "type": "movie",
+   "name": "Easy Girl",
+   "poster": "https://image.tmdb.org/t/p/w500/smsXBlR1cuxxsp7TXyOO2aVbp22.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/easy-girl-hd-2025/"
+  },
+  {
+   "id": "tt28637027",
+   "type": "movie",
+   "name": "Terrore negli abissi",
+   "poster": "https://image.tmdb.org/t/p/w500/qPvw21Y5pxojLQYDrK4ft5IYLlY.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/terrore-negli-abissi-hd-2025/"
+  },
+  {
+   "id": "tt38190257",
+   "type": "movie",
+   "name": "Your Heart Will Be Broken",
+   "poster": "https://image.tmdb.org/t/p/w500/3an9zd57gh4Vh1D2lqry3AzWHrG.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/your-heart-will-be-broken-hd-2026/"
+  },
+  {
+   "id": "tt37814507",
+   "type": "movie",
+   "name": "Serpenti",
+   "poster": "https://image.tmdb.org/t/p/w500/c9RBsjBZUWWetStAr56KcZpfTdw.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serpenti-hd-2026/"
+  },
+  {
    "id": "tt31378509",
    "type": "movie",
    "name": "Dune: Parte tre",
    "poster": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/dune-parte-tre-2026/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/dune-parte-tre-2026/"
   },
   {
    "id": "tt0824756",
    "type": "movie",
    "name": "Ghost Soldier",
    "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/ghost-soldier-hd-2026/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/ghost-soldier-hd-2026/"
   },
   {
    "id": "tt17081112",
    "type": "movie",
    "name": "Boonie Bears",
    "poster": "https://image.tmdb.org/t/p/w500/o3qnlWkWc6ANtq98szmZhyz22RP.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/boonie-bears-il-segreto-dei-due-mondi-hd-2026/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/boonie-bears-il-segreto-dei-due-mondi-hd-2026/"
   },
   {
    "id": "tt1468344",
    "type": "movie",
    "name": "Le leonesse",
    "poster": "https://image.tmdb.org/t/p/w500/irHrEhHYW4zkSiEBLFgnqh0rUR6.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/le-leonesse-hd-2025/"
-  },
-  {
-   "id": "tt34471850",
-   "type": "movie",
-   "name": "Protector",
-   "poster": "https://image.tmdb.org/t/p/w500/icOZpnGuH9YrEaW3wrw5GJaXGih.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/protector-hd-2025/"
-  },
-  {
-   "id": "tt38958590",
-   "type": "movie",
-   "name": "Mission: Cross 2",
-   "poster": "https://image.tmdb.org/t/p/w500/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/mission-cross-2-hd-2026/"
-  },
-  {
-   "id": "tt0457275",
-   "type": "movie",
-   "name": "Altered",
-   "poster": "https://image.tmdb.org/t/p/w500/niQq7jV4IgFcSsXYAyjYByUsZwK.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/altered-la-rivolta-hd-2025/"
-  },
-  {
-   "id": "tt21357150",
-   "type": "movie",
-   "name": "Avengers: Doomsday",
-   "poster": "https://image.tmdb.org/t/p/w500/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/avengers-doomsday-2026/"
-  },
-  {
-   "id": "tt32333324",
-   "type": "movie",
-   "name": "Batman: Knightfall",
-   "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/batman-knightfall-part-2-knightquest-sub-ita-2026/"
-  },
-  {
-   "id": "tt0051220",
-   "type": "movie",
-   "name": "Zemsta",
-   "poster": "https://image.tmdb.org/t/p/w500/5iT2VT81FKhaW4GQDYkOzrRKCzl.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/zemsta-vendetta-hd-2026/"
-  },
-  {
-   "id": "tt36408401",
-   "type": "movie",
-   "name": "Le nuove disavventure di Cliff Booth",
-   "poster": "https://image.tmdb.org/t/p/w500/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/le-nuove-disavventure-di-cliff-booth-hd-2026/"
-  },
-  {
-   "id": "tt36592916",
-   "type": "movie",
-   "name": "ChaO",
-   "poster": "https://image.tmdb.org/t/p/w500/9DUQNctXzcIWuOJDiYlVJdeCZyS.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.world/chao-hd-2025/"
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/le-leonesse-hd-2025/"
   }
  ]
 }

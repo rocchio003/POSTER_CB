@@ -1,11 +1,21 @@
 {
  "metas": [
   {
+   "id": "tt35726020",
+   "type": "series",
+   "name": "Kill Jackie",
+   "poster": "https://image.tmdb.org/t/p/w500/k3JoiX8NHVYAqB0NxW6LbN4BL1v.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/kill-jackie/",
+   "genres": [
+    "Serie TV"
+   ]
+  },
+  {
    "id": "tt1070744",
    "type": "series",
    "name": "The Twin",
    "poster": "https://image.tmdb.org/t/p/w500/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/the-twin/",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/the-twin/",
    "genres": [
     "Serie TV"
    ]
@@ -15,7 +25,7 @@
    "type": "series",
    "name": "Animal",
    "poster": "https://image.tmdb.org/t/p/w500/dTUzqX7Ude2JskIBQVgldRLEaaS.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/animal/",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/animal/",
    "genres": [
     "Serie TV"
    ]
@@ -25,7 +35,7 @@
    "type": "series",
    "name": "Dexter",
    "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/dexter/",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/dexter/",
    "genres": [
     "Serie TV"
    ]
@@ -35,7 +45,7 @@
    "type": "series",
    "name": "Frisco King",
    "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/frisco-king/",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/frisco-king/",
    "genres": [
     "Serie TV"
    ]
@@ -45,17 +55,17 @@
    "type": "series",
    "name": "Yellowjackets",
    "poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/yellowjackets/",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/yellowjackets/",
    "genres": [
     "Serie TV"
    ]
   },
   {
-   "id": "cb01s68747470733a2f2f636230316f6e652e6469676974616c2f736572696574762f7761722d696c2d6469766f727a696f2d64656c2d7365636f6c6f2f",
+   "id": "cb01s68747470733a2f2f636230316f6e652e73706163652f736572696574762f7761722d696c2d6469766f727a696f2d64656c2d7365636f6c6f2f",
    "type": "series",
    "name": "War - Il divorzio del secolo - 1×07",
-   "poster": "https://cb01one.digital/serietv/wp-content/uploads/2026/11/72VBsOrSqAL._SL1500_-29-200x300.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/war-il-divorzio-del-secolo/",
+   "poster": "https://cb01one.space/serietv/wp-content/uploads/2026/11/72VBsOrSqAL._SL1500_-29-200x300.jpg",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/war-il-divorzio-del-secolo/",
    "genres": [
     "Serie TV"
    ]
@@ -65,7 +75,7 @@
    "type": "series",
    "name": "Murder in the Dark",
    "poster": "https://image.tmdb.org/t/p/w500/u9QsseqFETplZsYeKCI1Y44EmZr.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/murder-in-the-dark/",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/murder-in-the-dark/",
    "genres": [
     "Serie TV"
    ]
@@ -75,7 +85,7 @@
    "type": "series",
    "name": "Maloney",
    "poster": "https://image.tmdb.org/t/p/w500/nAZg1S1o8Bc2V0cORaUZAk3ilrv.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/maloney/",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/maloney/",
    "genres": [
     "Serie TV"
    ]
@@ -85,7 +95,7 @@
    "type": "series",
    "name": "The Day",
    "poster": "https://image.tmdb.org/t/p/w500/tQpw2NlX50IXJ5KewqFvWBP56YB.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/the-day/",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/the-day/",
    "genres": [
     "Serie TV"
    ]
@@ -95,7 +105,7 @@
    "type": "series",
    "name": "Grey's Anatomy",
    "poster": "https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/greys-anatomy/",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/greys-anatomy/",
    "genres": [
     "Serie TV"
    ]
@@ -105,17 +115,7 @@
    "type": "series",
    "name": "Mistletoe Murders: Delitti sotto l'albero",
    "poster": "https://image.tmdb.org/t/p/w500/ejPrbnIcR5hNnnGdJTRn4CJKJ1d.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/mistletoe-murders-delitti-sotto-lalbero/",
-   "genres": [
-    "Serie TV"
-   ]
-  },
-  {
-   "id": "tt0285403",
-   "type": "series",
-   "name": "Scrubs",
-   "poster": "https://image.tmdb.org/t/p/w500/TTMDjYRpq5ZBbBLDNVPscvqel3.jpg",
-   "description": "Novità da CB01.\nPagina originale: https://cb01one.digital/serietv/scrubs/",
+   "description": "Novità da CB01.\nPagina originale: https://cb01one.space/serietv/mistletoe-murders-delitti-sotto-lalbero/",
    "genres": [
     "Serie TV"
    ]
